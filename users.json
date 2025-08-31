@@ -1,14 +1,17 @@
 [
   {
     "username": "rezzxyz",
-    "password": "reza32321"
+    "password": "reza32321",
+    "role": "user"
   },
   {
     "username": "admin",
-    "password": "admin123"
+    "password": "admin123",
+    "role": "admin"
   },
   {
     "username": "test",
-    "password": "y"
+    "password": "y",
+    "role": "admin"
   }
 ]
